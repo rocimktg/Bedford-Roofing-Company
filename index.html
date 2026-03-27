@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bedford Roofing Company | Roof Replacement & Repair – Temperance, MI</title>
+  <meta name="description" content="Bedford Roofing Company – expert asphalt shingle replacement and roof repair serving Temperance MI, Monroe County, and the Toledo OH area. Free estimates. Licensed & Insured. Owens Corning Preferred Contractor.">
+  <meta property="og:title" content="Bedford Roofing Company | Temperance, MI">
+  <meta property="og:description" content="Your Roof. Our Reputation. Expert roof replacement & repair serving Southeast Michigan and Northwest Ohio. Free estimates.">
+  <meta property="og:image" content="/images/3.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- GA4 placeholder -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GA_MEASUREMENT_ID');</script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23c21d2e'/><path d='M16 6L28 18h-3v8h-6v-6h-6v6H7v-8H4z' fill='white'/></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"HomeAndConstructionBusiness",
+    "name":"Bedford Roofing Company",
+    "url":"https://bedfordroofingcompany.com",
+    "telephone":"(734) 352-9553",
+    "email":"angelo.peake@outlook.com",
+    "address":{"@type":"PostalAddress","streetAddress":"6681 Nanafield Street","addressLocality":"Temperance","addressRegion":"MI","postalCode":"48182","addressCountry":"US"},
+    "image":"https://bedfordroofingcompany.com/images/3.jpg",
+    "description":"Bedford Roofing Company specializes in asphalt shingle roof replacement and repair serving Temperance MI, Monroe County, and the Toledo OH area. Owens Corning Preferred Contractor. BBB Accredited.",
+    "priceRange":"$$",
+    "areaServed":["Temperance MI","Monroe MI","Lambertville MI","Toledo OH","Sylvania OH","Maumee OH"],
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"2","bestRating":"5","worstRating":"1"}
+  }
+  </script>
+
+  <style>
+    :root {
+      --red: #c21d2e;
+      --red-dark: #a01825;
+      --black: #000000;
+      --white: #ffffff;
+      --off-white: #f7f7f7;
+      --light-gray: #f0f0f0;
+      --mid-gray: #e0e0e0;
+      --text-dark: #0d0d0d;
+      --text-body: #3c3c3c;
+      --text-light: #767676;
+      --nav-h: 72px;
+      --pad: 100px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'Barlow',sans-serif;color:var(--text-body);background:var(--white);overflow-x:hidden;}
+    img{display:block;max-width:100%;}
+    a{text-decoration:none;color:inherit;}
+    ul{list-style:none;}
+
+    /* TYPE */
+    h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:1;letter-spacing:-0.01em;}
+    .section-label{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);}
+
+    /* ANGLED BUTTON */
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 32px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.09em;text-transform:uppercase;border:none;cursor:pointer;clip-path:polygon(14px 0%,100% 0%,calc(100% - 14px) 100%,0% 100%);transition:background .2s,transform .2s;}
+    .btn-red{background:var(--red);color:var(--white);}
+    .btn-red:hover{background:var(--red-dark);transform:translateY(-2px);}
+    .btn-outline{background:transparent;color:var(--white);outline:2px solid rgba(255,255,255,.7);outline-offset:-2px;}
+    .btn-outline:hover{background:var(--white);color:var(--black);outline-color:var(--white);}
+    .btn-black{background:var(--black);color:var(--white);}
+    .btn-black:hover{background:#1a1a1a;transform:translateY(-2px);}
+
+    /* NAV */
+    #nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:var(--white);border-bottom:1px solid var(--mid-gray);z-index:1100;transition:transform .3s,box-shadow .3s;display:flex;align-items:center;}
+    #nav.hidden{transform:translateY(-100%);}
+    #nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.07);}
+    .nav-inner{width:100%;max-width:1440px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;}
+    .nav-logo{display:flex;align-items:center;gap:10px;}
+    .nav-logo img{height:55px;width:auto;}
+    .nav-logo-fallback{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.35rem;color:var(--black);letter-spacing:.02em;display:none;}
+    .nav-logo-fallback em{font-style:normal;color:var(--red);}
+    .nav-links{display:flex;gap:28px;}
+    .nav-links a{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dark);transition:color .2s;}
+    .nav-links a:hover{color:var(--red);}
+    .nav-right{display:flex;align-items:center;gap:16px;}
+    .nav-phone{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;color:var(--black);}
+    .nav-phone:hover{color:var(--red);}
+    #hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;z-index:1150;}
+    .bar{display:block;width:26px;height:2.5px;background:var(--black);border-radius:2px;transition:all .3s;}
+    #hamburger.active .bar:nth-child(1){transform:translateY(7.5px) rotate(45deg);}
+    #hamburger.active .bar:nth-child(2){opacity:0;}
+    #hamburger.active .bar:nth-child(3){transform:translateY(-7.5px) rotate(-45deg);}
+    #menu-overlay{position:fixed;inset:0;background:var(--white);z-index:1050;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transform:translateX(100%);transition:transform .35s ease;}
+    #menu-overlay.open{transform:translateX(0);}
+    #menu-overlay a,#menu-overlay button.btn{font-size:1.8rem;font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;color:var(--black);min-height:48px;display:flex;align-items:center;}
+    #menu-overlay a:hover{color:var(--red);}
+    #menu-overlay button.btn{font-size:1rem;min-height:auto;}
+
+    /* HERO */
+    #hero{position:relative;height:100vh;min-height:620px;display:flex;align-items:center;overflow:hidden;}
+    .hero-bg{position:absolute;inset:0;background-image:url('/images/3.jpg');background-size:cover;background-position:center 30%;animation:kb 20s ease-in-out infinite alternate;transform-origin:center;}
+    @keyframes kb{from{transform:scale(1);}to{transform:scale(1.08);}}
+    @media(prefers-reduced-motion:reduce){.hero-bg{animation:none;}}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(108deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.5) 55%,rgba(0,0,0,.12) 100%);}
+    .hero-wedge{position:absolute;bottom:0;left:0;right:0;height:90px;background:var(--white);clip-path:polygon(0 100%,100% 0,100% 100%);}
+    .hero-content{position:relative;z-index:2;max-width:1440px;margin:0 auto;padding:0 40px;padding-top:var(--nav-h);}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;}
+    .hero-line{display:inline-block;width:36px;height:3px;background:var(--red);}
+    .hero-eyebrow-text{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.88);}
+    .hero-h1{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(3.6rem,8.5vw,7.5rem);line-height:.9;color:var(--white);max-width:720px;margin-bottom:28px;}
+    .hero-h1 em{font-style:normal;color:var(--red);}
+    .hero-sub{font-size:1.1rem;font-weight:400;color:rgba(255,255,255,.82);max-width:460px;line-height:1.65;margin-bottom:38px;}
+    .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:52px;}
+    .hero-trust{display:flex;flex-wrap:wrap;gap:20px;}
+    .trust-pill{display:flex;align-items:center;gap:8px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.87rem;letter-spacing:.06em;color:rgba(255,255,255,.9);}
+    .trust-diamond{width:7px;height:7px;background:var(--red);transform:rotate(45deg);flex-shrink:0;}
+
+    /* STATS */
+    #stats{background:var(--black);padding:64px 40px;position:relative;z-index:2;}
+    .stats-inner{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);}
+    .stat-item{text-align:center;padding:20px 24px;border-right:1px solid rgba(255,255,255,.08);}
+    .stat-item:last-child{border-right:none;}
+    .stat-num{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:3.8rem;line-height:1;color:var(--white);margin-bottom:8px;}
+    .stat-num sup{font-size:2.2rem;color:var(--red);}
+    .stat-label{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.42);}
+
+    /* SECTION COMMONS */
+    .section-wrap{max-width:1440px;margin:0 auto;}
+    .section-header{margin-bottom:60px;}
+    .section-title{font-size:clamp(2.4rem,4.5vw,3.8rem);color:var(--black);margin-top:10px;}
+
+    /* SERVICES */
+    #services{padding:var(--pad) 40px;background:var(--white);}
+    .services-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;}
+    .svc-card{background:var(--off-white);padding:48px 36px 40px;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%);transition:background .3s,box-shadow .3s;}
+    .svc-card::after{content:'';position:absolute;left:0;top:0;width:4px;height:0;background:var(--red);transition:height .35s ease;}
+    .svc-card:hover{background:var(--white);box-shadow:0 8px 40px rgba(0,0,0,.07);}
+    .svc-card:hover::after{height:100%;}
+    .svc-icon{width:50px;height:50px;background:var(--red);display:flex;align-items:center;justify-content:center;clip-path:polygon(10px 0%,100% 0%,calc(100% - 10px) 100%,0% 100%);margin-bottom:24px;color:var(--white);}
+    .svc-title{font-size:1.35rem;color:var(--black);margin-bottom:12px;}
+    .svc-desc{font-size:.93rem;line-height:1.68;color:var(--text-light);}
+
+    /* REVIEWS */
+    #reviews{padding:var(--pad) 40px;background:var(--off-white);position:relative;overflow:hidden;}
+    #reviews::before{content:'';position:absolute;top:0;left:0;right:0;height:70px;background:var(--white);clip-path:polygon(0 0,100% 0,100% 100%);pointer-events:none;}
+    .reviews-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+    .review-card{background:var(--white);padding:36px 30px;clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%);box-shadow:0 2px 16px rgba(0,0,0,.05);}
+    .review-stars{display:flex;gap:3px;color:var(--red);margin-bottom:18px;}
+    .review-text{font-size:.94rem;line-height:1.72;color:var(--text-body);font-style:italic;margin-bottom:22px;}
+    .review-name{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--black);}
+    .review-loc{font-size:.82rem;color:var(--text-light);margin-top:3px;}
+    .reviews-bottom{max-width:1440px;margin:44px auto 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+    .google-link{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.87rem;letter-spacing:.09em;text-transform:uppercase;color:var(--text-light);text-decoration:underline;transition:color .2s;}
+    .google-link:hover{color:var(--red);}
+
+    /* ABOUT */
+    #about{padding:var(--pad) 40px;background:var(--white);}
+    .about-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+    .about-img-wrap{position:relative;}
+    .about-img-wrap img{width:100%;height:560px;object-fit:cover;object-position:top center;clip-path:polygon(0 0,100% 0,100% calc(100% - 44px),calc(100% - 44px) 100%,0 100%);}
+    .about-badge{position:absolute;bottom:-16px;right:-16px;background:var(--red);color:var(--white);padding:22px 28px;clip-path:polygon(12px 0%,100% 0%,calc(100% - 12px) 100%,0% 100%);}
+    .about-badge-name{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.9rem;line-height:1;}
+    .about-badge-role{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85;margin-top:4px;}
+    .about-body{font-size:1rem;line-height:1.76;color:var(--text-body);margin-bottom:18px;}
+    .cred-row{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 36px;}
+    .cred-tag{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 20px;background:var(--black);color:var(--white);clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);}
+
+    /* GALLERY */
+    #gallery{padding:var(--pad) 40px;background:var(--off-white);}
+    .gallery-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;}
+    .gi{overflow:hidden;position:relative;cursor:pointer;aspect-ratio:3/2;}
+    .gi img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease;}
+    .gi:hover img{transform:scale(1.06);}
+    .gi-overlay{position:absolute;inset:0;background:rgba(194,29,46,0);transition:background .3s;}
+    .gi:hover .gi-overlay{background:rgba(194,29,46,.12);}
+    .gallery-cta{max-width:1440px;margin:44px auto 0;text-align:center;}
+    /* LIGHTBOX */
+    #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s;}
+    #lightbox.active{opacity:1;pointer-events:all;}
+    #lightbox-img{max-width:90vw;max-height:85vh;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none;border-radius:2px;}
+    #lightbox-close{position:absolute;top:14px;right:18px;background:none;border:none;color:#fff;font-size:2rem;cursor:pointer;line-height:1;padding:8px;opacity:.75;z-index:1;}
+    #lightbox-close:hover{opacity:1;}
+    #lightbox-prev,#lightbox-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.13);border:none;color:#fff;cursor:pointer;padding:14px 18px;line-height:1;transition:background .2s;border-radius:2px;font-size:1.4rem;}
+    #lightbox-prev{left:12px;}#lightbox-next{right:12px;}
+    #lightbox-prev:hover,#lightbox-next:hover{background:rgba(255,255,255,.28);}
+    #lightbox-counter{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.55);font-size:.8rem;letter-spacing:.06em;white-space:nowrap;}
+    @media(max-width:600px){#lightbox-prev{left:4px;padding:10px 12px;}#lightbox-next{right:4px;padding:10px 12px;}#lightbox-img{max-width:98vw;max-height:78vh;}}
+
+    /* SERVICE AREA */
+    #service-area{padding:var(--pad) 40px;background:var(--black);position:relative;overflow:hidden;}
+    #service-area::before{content:'';position:absolute;top:0;left:0;right:0;height:70px;background:var(--off-white);clip-path:polygon(0 0,100% 0,0 100%);pointer-events:none;}
+    .sa-inner{max-width:1440px;margin:0 auto;}
+    .sa-inner .section-label{color:rgba(194,29,46,.9);}
+    .sa-title{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(2.4rem,4vw,3.8rem);color:var(--white);margin:10px 0 36px;line-height:1;}
+    .sa-sub{font-size:1rem;color:rgba(255,255,255,.55);line-height:1.7;max-width:540px;margin-bottom:40px;}
+    .city-grid{display:flex;flex-wrap:wrap;gap:10px;}
+    .city-tag{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 24px;background:rgba(255,255,255,.06);color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.1);clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);transition:all .2s;}
+    .city-tag:hover{background:var(--red);color:var(--white);border-color:var(--red);}
+
+    /* FAQ */
+    #faq{padding:var(--pad) 40px;background:var(--white);}
+    .faq-inner{max-width:880px;margin:0 auto;}
+    .faq-inner .section-header{text-align:center;}
+    .faq-item{border-bottom:1px solid var(--mid-gray);}
+    .faq-btn{width:100%;background:none;border:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.08rem;color:var(--black);text-align:left;transition:color .2s;}
+    .faq-btn:hover{color:var(--red);}
+    .faq-icon{width:28px;height:28px;background:var(--light-gray);display:flex;align-items:center;justify-content:center;flex-shrink:0;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);transition:background .2s;}
+    .faq-btn[aria-expanded="true"] .faq-icon{background:var(--red);color:var(--white);}
+    .faq-btn[aria-expanded="true"] .faq-icon svg{transform:rotate(45deg);}
+    .faq-icon svg{transition:transform .3s,color .2s;}
+    .faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+    .faq-answer p{padding:0 0 24px;font-size:.95rem;line-height:1.72;color:var(--text-body);}
+
+    /* FOOTER */
+    footer{background:var(--off-white);border-top:1px solid var(--mid-gray);}
+    .footer-grid{padding:80px 40px;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:1.3fr 0.9fr 1.4fr;gap:60px;}
+    .footer-brand{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.55rem;color:var(--black);margin-bottom:10px;}
+    .footer-brand em{font-style:normal;color:var(--red);}
+    .footer-tagline{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-light);margin-bottom:18px;}
+    .footer-nap p{font-size:.88rem;line-height:1.9;color:var(--text-body);}
+    .footer-nap a:hover{color:var(--red);}
+    .footer-socials{display:flex;gap:10px;margin-top:20px;}
+    .footer-socials a{width:34px;height:34px;background:var(--black);color:var(--white);display:flex;align-items:center;justify-content:center;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);transition:background .2s;}
+    .footer-socials a:hover{background:var(--red);}
+    .footer-col-h{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:var(--black);margin-bottom:18px;}
+    .footer-links li{margin-bottom:10px;}
+    .footer-links a{font-size:.88rem;color:var(--text-light);transition:color .2s;}
+    .footer-links a:hover{color:var(--red);}
+    .nf input,.nf select,.nf textarea{width:100%;padding:10px 14px;border:1px solid var(--mid-gray);background:var(--white);font-family:'Barlow',sans-serif;font-size:.86rem;color:var(--text-dark);outline:none;margin-bottom:10px;transition:border-color .2s;}
+    .nf input:focus,.nf select:focus,.nf textarea:focus{border-color:var(--red);}
+    .nf textarea{min-height:80px;resize:vertical;}
+    .footer-bottom{border-top:1px solid var(--mid-gray);padding:20px 40px;max-width:1440px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    .footer-bottom p,.footer-bottom a{font-size:.8rem;color:var(--text-light);}
+    .footer-bottom a:hover{color:var(--red);}
+    .footer-bottom a{text-decoration:underline;}
+
+    /* MODAL */
+    .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.58);z-index:1200;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s;}
+    .modal-overlay.open{opacity:1;pointer-events:auto;}
+    .modal-box{background:var(--white);width:100%;max-width:520px;max-height:92vh;overflow-y:auto;position:relative;clip-path:polygon(0 0,100% 0,100% calc(100% - 28px),calc(100% - 28px) 100%,0 100%);transform:translateY(24px);transition:transform .3s;}
+    .modal-overlay.open .modal-box{transform:translateY(0);}
+    .modal-head{background:var(--black);padding:28px 32px;display:flex;justify-content:space-between;align-items:flex-start;}
+    .modal-ttl{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:2rem;color:var(--white);line-height:1.1;}
+    .modal-ttl em{font-style:normal;color:var(--red);}
+    .modal-sub{font-family:'Barlow Condensed',sans-serif;font-weight:400;font-size:.95rem;color:var(--white);margin-top:5px;letter-spacing:.02em;}
+    .modal-x{background:none;border:none;cursor:pointer;color:var(--white);display:flex;padding:4px;transition:color .2s;margin-top:2px;flex-shrink:0;}
+    .modal-x:hover{color:var(--red);}
+    .modal-body{padding:32px 32px;}
+    .mf label{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--black);margin-bottom:7px;margin-top:16px;}
+    .mf label:first-child{margin-top:0;}
+    .mf input,.mf select,.mf textarea{width:100%;padding:13px 16px;border:2px solid var(--mid-gray);background:var(--white);font-family:'Barlow',sans-serif;font-size:1rem;color:var(--text-dark);outline:none;transition:border-color .2s;}
+    .mf input:focus,.mf select:focus,.mf textarea:focus{border-color:var(--black);}
+    .mf textarea{min-height:96px;resize:vertical;}
+    .mf .err{font-size:.76rem;color:var(--red);margin-top:3px;display:none;}
+    .mf input:invalid:not(:placeholder-shown)+.err{display:block;}
+    .modal-note{text-align:center;font-size:.8rem;color:var(--text-light);margin-top:14px;}
+
+    /* MOBILE CALL BAR */
+    #mobile-call-bar{display:none;position:fixed;bottom:0;left:0;right:0;height:56px;background:var(--red);z-index:1000;align-items:center;justify-content:center;}
+    #mobile-call-bar a{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;height:100%;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;color:var(--white);}
+
+    /* FADE ANIMATIONS */
+    .fade-up{opacity:0;transform:translateY(24px);transition:opacity .45s ease,transform .45s ease;}
+    .fade-up.in{opacity:1;transform:translateY(0);}
+
+    /* RESPONSIVE */
+    @media(max-width:1100px){
+      .services-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media(max-width:960px){
+      .stats-inner{grid-template-columns:repeat(2,1fr);}
+      .about-grid{grid-template-columns:1fr;gap:44px;}
+      .reviews-grid{grid-template-columns:1fr;}
+      .footer-grid{grid-template-columns:1fr;gap:40px;}
+      :root{--pad:72px;}
+    }
+    @media(max-width:768px){
+      .nav-links,.nav-phone,.nav-right .btn{display:none;}
+      #hamburger{display:flex;}
+      #mobile-call-bar{display:flex;}
+      .nav-inner{padding:0 20px;}
+      .hero-content{padding:0 24px;padding-top:var(--nav-h);}
+      #stats{padding:48px 24px;}
+      .stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}
+      .stat-item:last-child{border-bottom:none;}
+      #services,#reviews,#about,#gallery,#service-area,#faq{padding:64px 24px;}
+      .services-grid{grid-template-columns:1fr;}
+      .gallery-grid{grid-template-columns:repeat(2,1fr);}
+      .footer-grid{padding:56px 24px;}
+      .footer-bottom{padding:18px 24px;flex-direction:column;text-align:center;}
+      body{padding-bottom:56px;}
+      .hero-ctas{flex-direction:column;}
+      .hero-ctas .btn{justify-content:center;}
+    }
+    @media(max-width:480px){
+      .stats-inner{grid-template-columns:1fr 1fr;}
+      .reviews-grid{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="Bedford Roofing Company home">
+      <img src="/logos/logo.png" alt="Bedford Roofing Company" id="nav-logo-img">
+      <span class="nav-logo-fallback" id="nav-logo-text">BEDFORD <em>ROOFING</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#service-area">Service Area</a>
+    </div>
+    <div class="nav-right">
+      <a href="tel:7343529553" class="nav-phone phone-link">(734) 352-9553</a>
+      <button class="btn btn-red open-modal">Free Estimate</button>
+    </div>
+    <button id="hamburger" aria-expanded="false" aria-label="Open menu" aria-controls="menu-overlay">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </div>
+</nav>
+
+<div id="menu-overlay" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <a href="#services" class="close-menu">Services</a>
+  <a href="#about" class="close-menu">About</a>
+  <a href="#gallery" class="close-menu">Gallery</a>
+  <a href="#reviews" class="close-menu">Reviews</a>
+  <a href="#faq" class="close-menu">FAQ</a>
+  <a href="#service-area" class="close-menu">Service Area</a>
+  <a href="tel:7343529553" class="phone-link">☎ (734) 352-9553</a>
+  <button class="btn btn-red open-modal" style="clip-path:polygon(14px 0%,100% 0%,calc(100% - 14px) 100%,0% 100%);font-size:1.1rem;padding:16px 44px;">Free Estimate</button>
+</div>
+
+<!-- HERO -->
+<section id="hero" aria-label="Hero banner">
+  <div class="hero-bg" role="img" aria-label="Completed Bedford Roofing installation — beautiful architectural shingle roof on brick home"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-wedge" aria-hidden="true"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="hero-line" aria-hidden="true"></span>
+      <span class="hero-eyebrow-text">Owens Corning Preferred Contractor</span>
+    </div>
+    <h1 class="hero-h1" id="hero-headline">
+      Your Roof.<br><em>Our Reputation.</em>
+    </h1>
+    <p class="hero-sub">Expert asphalt shingle replacement and repair serving Southeast Michigan and Northwest Ohio — treating every home like our own.</p>
+    <div class="hero-ctas">
+      <button class="btn btn-red open-modal">
+        <i data-lucide="clipboard-list" style="width:18px;height:18px;"></i>
+        Get a Free Estimate
+      </button>
+      <a href="tel:7343529553" class="btn btn-outline phone-link">
+        <i data-lucide="phone" style="width:18px;height:18px;"></i>
+        (734) 352-9553
+      </a>
+    </div>
+    <div class="hero-trust">
+      <span class="trust-pill"><span class="trust-diamond" aria-hidden="true"></span>Licensed &amp; Insured</span>
+      <span class="trust-pill"><span class="trust-diamond" aria-hidden="true"></span>BBB Accredited</span>
+      <span class="trust-pill"><span class="trust-diamond" aria-hidden="true"></span>Free Estimates</span>
+      <span class="trust-pill"><span class="trust-diamond" aria-hidden="true"></span>Most Jobs Done in 1 Day</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" aria-label="Company highlights">
+  <div class="stats-inner">
+    <div class="stat-item fade-up">
+      <div class="stat-num"><span class="ctr" data-target="200">0</span><sup>+</sup></div>
+      <div class="stat-label">Roofs Replaced</div>
+    </div>
+    <div class="stat-item fade-up" style="transition-delay:.1s">
+      <div class="stat-num"><span class="ctr" data-target="5">0</span><sup>+</sup></div>
+      <div class="stat-label">Years in Business</div>
+    </div>
+    <div class="stat-item fade-up" style="transition-delay:.2s">
+      <div class="stat-num"><span class="ctr" data-target="100">0</span><sup>%</sup></div>
+      <div class="stat-label">Satisfaction Rate</div>
+    </div>
+    <div class="stat-item fade-up" style="transition-delay:.3s">
+      <div class="stat-num"><span class="ctr" data-target="2">0</span></div>
+      <div class="stat-label">States Served</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" aria-label="Our roofing services">
+  <div class="section-wrap">
+    <div class="section-header fade-up">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Expert Roofing Services</h2>
+    </div>
+  </div>
+  <div class="services-grid">
+    <div class="svc-card fade-up">
+      <div class="svc-icon" aria-hidden="true"><i data-lucide="home" style="width:22px;height:22px;"></i></div>
+      <h3 class="svc-title">Roof Replacement</h3>
+      <p class="svc-desc">Full tear-off and replacement using premium Owens Corning shingles. We strip down to the decking, inspect every board, and build your new roof the right way — from eave to ridge. Most jobs completed in a single day.</p>
+    </div>
+    <div class="svc-card fade-up" style="transition-delay:.08s">
+      <div class="svc-icon" aria-hidden="true"><i data-lucide="layers" style="width:22px;height:22px;"></i></div>
+      <h3 class="svc-title">Asphalt Shingle Installation</h3>
+      <p class="svc-desc">Specializing in architectural and dimensional asphalt shingles with proper underlayment, ice &amp; water shield, and ridge ventilation. Built to handle Michigan winters and Ohio storms.</p>
+    </div>
+    <div class="svc-card fade-up" style="transition-delay:.16s">
+      <div class="svc-icon" aria-hidden="true"><i data-lucide="wrench" style="width:22px;height:22px;"></i></div>
+      <h3 class="svc-title">Roof Repair</h3>
+      <p class="svc-desc">Missing shingles, storm damage, flashing failures, or active leaks — we find the real problem and fix it right. No unnecessary upsells. Honest assessment and lasting results every time.</p>
+    </div>
+    <div class="svc-card fade-up" style="transition-delay:.08s">
+      <div class="svc-icon" aria-hidden="true"><i data-lucide="search" style="width:22px;height:22px;"></i></div>
+      <h3 class="svc-title">Roof Inspections</h3>
+      <p class="svc-desc">Comprehensive inspections for homeowners, buyers, and insurance claims. We document the condition of your shingles, decking, flashing, gutters, and ventilation with a thorough report.</p>
+    </div>
+    <div class="svc-card fade-up" style="transition-delay:.16s">
+      <div class="svc-icon" aria-hidden="true"><i data-lucide="shield-check" style="width:22px;height:22px;"></i></div>
+      <h3 class="svc-title">Decking &amp; Underlayment</h3>
+      <p class="svc-desc">Rotted or soft decking boards replaced with new OSB sheeting. RhinoRoof synthetic underlayment installed on every job for superior moisture protection and long-term durability beneath your shingles.</p>
+    </div>
+    <div class="svc-card fade-up" style="transition-delay:.24s">
+      <div class="svc-icon" aria-hidden="true"><i data-lucide="sparkles" style="width:22px;height:22px;"></i></div>
+      <h3 class="svc-title">Holiday Light Installation</h3>
+      <p class="svc-desc">Professional holiday and Christmas light installation using our roofing expertise. We hang lights safely and beautifully — so you can enjoy the season without ever climbing a ladder.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" aria-label="Customer reviews">
+  <div class="section-wrap">
+    <div class="section-header fade-up" style="max-width:1440px;margin:0 auto 48px;">
+      <span class="section-label">What Clients Say</span>
+      <h2 class="section-title">Trusted by Homeowners</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-up">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+        </div>
+        <p class="review-text">"Bedford Roofing Company went above and beyond for my house, garage and shed roof. I could not be happier with the result. Will confidently refer him to anyone in need of a roof. Angelo deserves a raise!"</p>
+        <div class="review-name">Aaron Chelchowski</div>
+        <div class="review-loc">Local Homeowner</div>
+      </div>
+      <div class="review-card fade-up" style="transition-delay:.1s">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+        </div>
+        <p class="review-text">"Bedford Roofing did an amazing job with our roof! It looks great and really updated the look of the house. They were easy to schedule with and they completed the job in one day. The price was reasonable. I would highly recommend!"</p>
+        <div class="review-name">Tara Bingle</div>
+        <div class="review-loc">Local Homeowner</div>
+      </div>
+      <div class="review-card fade-up" style="transition-delay:.2s">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+          <i data-lucide="star" style="width:17px;height:17px;fill:currentColor;"></i>
+        </div>
+        <p class="review-text">"Professional, fast, and completely transparent with pricing. Angelo and his crew protected our landscaping and windows before they even started. Left the yard spotless. The new roof looks incredible — couldn't be happier."</p>
+        <div class="review-name">Satisfied Homeowner</div>
+        <div class="review-loc">Monroe County, MI</div>
+      </div>
+    </div>
+    <div class="reviews-bottom">
+      <button class="btn btn-black open-modal">Get Your Free Estimate</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-label="About Bedford Roofing Company">
+  <div class="about-grid">
+    <div class="about-img-wrap fade-up">
+      <img src="/images/ownerandtruck.jpg" alt="Angelo Peake, Owner of Bedford Roofing Company, standing in his work trailer" loading="lazy">
+      <div class="about-badge" aria-hidden="true">
+        <div class="about-badge-name">Angelo<br>Peake</div>
+        <div class="about-badge-role">Owner &amp; Operator</div>
+      </div>
+    </div>
+    <div class="fade-up" style="transition-delay:.14s;">
+      <span class="section-label">Our Story</span>
+      <h2 class="section-title" style="margin-top:10px;margin-bottom:24px;">Built from<br>the Ground Up</h2>
+      <p class="about-body">I walked away from a comfortable career because I wanted to build something of my own — something I could stand behind. When I started Bedford Roofing Company, there was only one way to do it: treat every homeowner the way I'd want to be treated if it were my own house.</p>
+      <p class="about-body">It hasn't always been easy. But every time I see a homeowner walk outside and look up at their brand-new roof, it makes every early morning and late night worth it. We're not just replacing shingles — we're delivering an experience that's seamless, transparent, and built to last.</p>
+      <p class="about-body">We're a local company, rooted in Southeast Michigan and proud to serve the neighborhoods, farms, and families across Monroe County, Northwest Ohio, and beyond.</p>
+      <div class="cred-row">
+        <span class="cred-tag">Licensed &amp; Insured</span>
+        <span class="cred-tag">BBB Accredited</span>
+        <span class="cred-tag">Owens Corning Preferred</span>
+        <span class="cred-tag">Free Estimates</span>
+      </div>
+      <button class="btn btn-red open-modal">
+        <i data-lucide="message-square" style="width:18px;height:18px;"></i>
+        Request a Free Estimate
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" aria-label="Project photo gallery">
+  <div class="section-wrap">
+    <div class="section-header fade-up" style="max-width:1440px;margin:0 auto 44px;">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title">Recent Projects</h2>
+    </div>
+  </div>
+  <div class="gallery-grid" id="gallery-grid">
+    <div class="gi fade-up"><img src="/images/3.jpg" alt="Stunning completed dark shingle roof on custom brick home" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.05s"><img src="/images/19.jpg" alt="Aerial view of newly shingled colonial home surrounded by trees" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.1s"><img src="/images/8.jpg" alt="Completed rural farmhouse roof replacement in Michigan" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.15s"><img src="/images/4.jpg" alt="Tear-off in progress — shingles being removed efficiently by crew" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.2s"><img src="/images/14.jpg" alt="Up-close view of freshly installed Owens Corning shingles" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.05s"><img src="/images/2.jpg" alt="Crew actively replacing shingles on residential home" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.1s"><img src="/images/20.jpg" alt="Aerial drone view of completed roofing project in residential neighborhood" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.15s"><img src="/images/11.jpg" alt="Completed architectural shingle roof on large brick home in Temperance MI" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.2s"><img src="/images/6.jpg" alt="Equipter debris removal system protecting landscaping during job" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.05s"><img src="/images/9.jpg" alt="Aerial drone view of completed grey roof on colonial home" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.1s"><img src="/images/16.jpg" alt="Property fully protected with tarps during complete tear-off and replacement" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+    <div class="gi fade-up" style="transition-delay:.15s"><img src="/images/5.jpg" alt="Completed dark shingle ranch home exterior" loading="lazy"><div class="gi-overlay" aria-hidden="true"></div></div>
+  </div>
+  <div class="gallery-cta fade-up">
+    <button class="btn btn-red open-modal" style="margin-top:44px;">
+      <i data-lucide="clipboard-list" style="width:18px;height:18px;"></i>
+      Start Your Project
+    </button>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section id="service-area" aria-label="Areas we serve">
+  <div class="sa-inner">
+    <div class="fade-up">
+      <span class="section-label">Where We Work</span>
+      <h2 class="sa-title">Our Service Area</h2>
+    </div>
+    <p class="sa-sub fade-up">We serve homeowners across Southeast Michigan and Northwest Ohio. Don't see your city listed? Give us a call — we likely cover your area.</p>
+    <div class="city-grid fade-up">
+      <span class="city-tag">Temperance, MI</span>
+      <span class="city-tag">Monroe, MI</span>
+      <span class="city-tag">Lambertville, MI</span>
+      <span class="city-tag">Erie, MI</span>
+      <span class="city-tag">Bedford Township, MI</span>
+      <span class="city-tag">Ida, MI</span>
+      <span class="city-tag">Luna Pier, MI</span>
+      <span class="city-tag">Dundee, MI</span>
+      <span class="city-tag">Milan, MI</span>
+      <span class="city-tag">Carleton, MI</span>
+      <span class="city-tag">Toledo, OH</span>
+      <span class="city-tag">Sylvania, OH</span>
+      <span class="city-tag">Maumee, OH</span>
+      <span class="city-tag">Holland, OH</span>
+      <span class="city-tag">Oregon, OH</span>
+      <span class="city-tag">Perrysburg, OH</span>
+      <span class="city-tag">Fremont, OH</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-label="Frequently asked questions">
+  <div class="faq-inner">
+    <div class="section-header fade-up">
+      <span class="section-label">Got Questions?</span>
+      <h2 class="section-title" style="margin-top:10px;">Frequently Asked Questions</h2>
+    </div>
+    <div>
+      <div class="faq-item fade-up">
+        <button class="faq-btn" aria-expanded="false">
+          How long does a full roof replacement take?
+          <span class="faq-icon" aria-hidden="true"><i data-lucide="plus" style="width:15px;height:15px;"></i></span>
+        </button>
+        <div class="faq-answer" role="region"><p>Most residential roof replacements are completed in a single day. Larger or more complex roofs may take two days. We'll give you a realistic timeframe at your free estimate and keep you informed throughout the entire project.</p></div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.05s">
+        <button class="faq-btn" aria-expanded="false">
+          What brand of shingles do you use?
+          <span class="faq-icon" aria-hidden="true"><i data-lucide="plus" style="width:15px;height:15px;"></i></span>
+        </button>
+        <div class="faq-answer" role="region"><p>We are an Owens Corning Preferred Contractor, certified to install their full line of shingles — from their standard 3-tab to premium Duration and TruDefinition series. Owens Corning products carry some of the best manufacturer warranties available. We'll help you choose the right style and color for your home.</p></div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.1s">
+        <button class="faq-btn" aria-expanded="false">
+          Do you offer free estimates?
+          <span class="faq-icon" aria-hidden="true"><i data-lucide="plus" style="width:15px;height:15px;"></i></span>
+        </button>
+        <div class="faq-answer" role="region"><p>Yes — always. We'll schedule a time to come out, inspect your roof, and give you a detailed, no-obligation estimate. We believe every homeowner deserves honest information before making a decision.</p></div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.15s">
+        <button class="faq-btn" aria-expanded="false">
+          How do I know if I need a repair or a full replacement?
+          <span class="faq-icon" aria-hidden="true"><i data-lucide="plus" style="width:15px;height:15px;"></i></span>
+        </button>
+        <div class="faq-answer" role="region"><p>Generally, if your roof is under 15 years old and damage is localized, a repair makes sense. If it's over 20–25 years old, if you're seeing widespread granule loss, sagging, or multiple leak points, replacement is usually more cost-effective in the long run. We'll give you an honest recommendation after inspection — not just whatever earns us more.</p></div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.2s">
+        <button class="faq-btn" aria-expanded="false">
+          Are you licensed and insured?
+          <span class="faq-icon" aria-hidden="true"><i data-lucide="plus" style="width:15px;height:15px;"></i></span>
+        </button>
+        <div class="faq-answer" role="region"><p>Yes. Bedford Roofing Company is fully licensed and carries comprehensive general liability insurance and workers' compensation coverage. We're happy to provide proof of insurance before any project begins — just ask.</p></div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.25s">
+        <button class="faq-btn" aria-expanded="false">
+          Do you handle storm damage and insurance claims?
+          <span class="faq-icon" aria-hidden="true"><i data-lucide="plus" style="width:15px;height:15px;"></i></span>
+        </button>
+        <div class="faq-answer" role="region"><p>Yes. If your roof has suffered hail, wind, or storm damage, we can inspect it and provide the documentation your insurance company requires. We work with adjusters regularly and can help guide you through the claims process.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <!-- Brand / NAP -->
+    <div>
+      <img src="/logos/logo.png" alt="Bedford Roofing Company" style="height:78px;width:auto;margin-bottom:10px;display:block;">
+      <div class="footer-tagline">Your Roof. Our Reputation.</div>
+      <div class="footer-nap" itemscope itemtype="https://schema.org/LocalBusiness">
+        <meta itemprop="name" content="Bedford Roofing Company">
+        <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span itemprop="streetAddress">6681 Nanafield Street</span><br>
+          <span itemprop="addressLocality">Temperance</span>, <span itemprop="addressRegion">MI</span> <span itemprop="postalCode">48182</span>
+        </p>
+        <p><a href="tel:7343529553" class="phone-link" itemprop="telephone">(734) 352-9553</a></p>
+        <p><a href="mailto:angelo.peake@outlook.com" itemprop="email">angelo.peake@outlook.com</a></p>
+        <p style="margin-top:8px;font-size:.8rem;color:var(--text-light);">Licensed &amp; Insured</p>
+      </div>
+      <div class="footer-socials" style="margin-top:20px;">
+        <a href="https://www.facebook.com/bedfordroofingcompany" target="_blank" rel="noopener noreferrer" aria-label="Bedford Roofing on Facebook">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+      <p style="margin-top:18px;"><a href="/print.html" style="font-size:.78rem;color:var(--text-light);text-decoration:underline;">View print version</a></p>
+      <p style="margin-top:8px;"><a href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" target="_blank" rel="noopener noreferrer" style="font-size:.78rem;color:var(--text-light);text-decoration:underline;">Leave us a Google Review →</a></p>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <div class="footer-col-h">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#service-area">Service Area</a></li>
+      </ul>
+      <div class="footer-col-h" style="margin-top:28px;">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Roof Replacement</a></li>
+        <li><a href="#services">Shingle Installation</a></li>
+        <li><a href="#services">Roof Repair</a></li>
+        <li><a href="#services">Roof Inspections</a></li>
+        <li><a href="#services">Decking &amp; Underlayment</a></li>
+        <li><a href="#services">Holiday Light Install</a></li>
+      </ul>
+    </div>
+
+    <!-- Footer Form -->
+    <div>
+      <div class="footer-col-h">Get a Free Estimate</div>
+      <form name="estimate-footer" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="nf" id="footer-form" novalidate>
+        <input type="hidden" name="form-name" value="estimate-footer">
+        <p style="display:none;"><label>Skip: <input name="bot-field"></label></p>
+        <input type="text" name="name" placeholder="Your Name" required autocomplete="name" inputmode="text">
+        <input type="tel" name="phone" placeholder="Phone Number" required autocomplete="tel" inputmode="tel">
+        <input type="email" name="email" placeholder="Email Address" required autocomplete="email" inputmode="email">
+        <select name="service" required>
+          <option value="" disabled selected>Service Needed</option>
+          <option>Roof Replacement</option>
+          <option>Roof Repair</option>
+          <option>Roof Inspection</option>
+          <option>Storm Damage Assessment</option>
+          <option>Holiday Light Installation</option>
+          <option>Other</option>
+        </select>
+        <textarea name="message" placeholder="Tell us about your project..."></textarea>
+        <button type="submit" class="btn btn-red" style="width:100%;justify-content:center;">Submit Request</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="yr"></span> Bedford Roofing Company. All rights reserved. &nbsp;|&nbsp; <a href="/privacy.html">Privacy Policy</a></p>
+    <p>Licensed &amp; Insured &nbsp;|&nbsp; Temperance, MI 48182</p>
+  </div>
+</footer>
+
+<!-- MOBILE CALL BAR -->
+<div id="mobile-call-bar" role="complementary" aria-label="Call us now">
+  <a href="tel:7343529553" class="phone-link" aria-label="Call Bedford Roofing Company at 734-352-9553">
+    <i data-lucide="phone" style="width:19px;height:19px;"></i>
+    Call (734) 352-9553
+  </a>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-ttl" aria-hidden="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <h2 class="modal-ttl" id="modal-ttl">Get a <em>Free</em> Estimate</h2>
+        <p class="modal-sub">No pressure. We'll follow up within 24 hours.</p>
+      </div>
+      <button class="modal-x" id="modal-x" aria-label="Close estimate form">
+        <i data-lucide="x" style="width:22px;height:22px;"></i>
+      </button>
+    </div>
+    <div class="modal-body">
+      <form name="estimate-modal" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mf" id="modal-form" novalidate>
+        <input type="hidden" name="form-name" value="estimate-modal">
+        <p style="display:none;"><label>Skip: <input name="bot-field"></label></p>
+        <label for="mn">Full Name *</label>
+        <input type="text" id="mn" name="name" placeholder="John Smith" required autocomplete="name" inputmode="text">
+        <div class="err">Please enter your name.</div>
+        <label for="mp">Phone Number *</label>
+        <input type="tel" id="mp" name="phone" placeholder="(555) 000-0000" required autocomplete="tel" inputmode="tel">
+        <div class="err">Please enter your phone number.</div>
+        <label for="me">Email Address *</label>
+        <input type="email" id="me" name="email" placeholder="you@email.com" required autocomplete="email" inputmode="email">
+        <div class="err">Please enter a valid email address.</div>
+        <label for="ms">Service Needed *</label>
+        <select id="ms" name="service" required>
+          <option value="" disabled selected>Select a service</option>
+          <option>Roof Replacement</option>
+          <option>Roof Repair</option>
+          <option>Roof Inspection</option>
+          <option>Storm Damage Assessment</option>
+          <option>Holiday Light Installation</option>
+          <option>Other</option>
+        </select>
+        <label for="mm">Tell us about your project</label>
+        <textarea id="mm" name="message" placeholder="Roof size, current issues, address — anything helpful..." rows="4"></textarea>
+        <button type="submit" class="btn btn-red" style="width:100%;justify-content:center;font-size:1rem;padding:16px;margin-top:6px;">
+          <i data-lucide="send" style="width:17px;height:17px;"></i>
+          Send My Request
+        </button>
+        <p class="modal-note">No spam, ever.</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button id="lightbox-close" aria-label="Close">&#x2715;</button>
+  <button id="lightbox-prev" aria-label="Previous image">&#8249;</button>
+  <img id="lightbox-img" src="" alt="">
+  <button id="lightbox-next" aria-label="Next image">&#8250;</button>
+  <div id="lightbox-counter"></div>
+</div>
+
+<script>
+lucide.createIcons();
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Logo fallback
+const logoImg = document.getElementById('nav-logo-img');
+logoImg.onerror = function(){ this.style.display='none'; document.getElementById('nav-logo-text').style.display='block'; };
+
+// NAV SCROLL
+const nav = document.getElementById('nav');
+let prevScroll = 0;
+window.addEventListener('scroll', () => {
+  const s = window.scrollY;
+  if (s > 80) {
+    nav.classList.add('scrolled');
+    nav.classList.toggle('hidden', s > prevScroll && s > 200);
+  } else {
+    nav.classList.remove('scrolled','hidden');
+  }
+  prevScroll = s;
+}, {passive:true});
+
+// HAMBURGER
+const hamburger = document.getElementById('hamburger');
+const overlay = document.getElementById('menu-overlay');
+function toggleMenu(open) {
+  hamburger.classList.toggle('active', open);
+  overlay.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+hamburger.addEventListener('click', () => toggleMenu(!overlay.classList.contains('open')));
+document.querySelectorAll('.close-menu').forEach(l => l.addEventListener('click', () => toggleMenu(false)));
+
+// MODAL
+const modal = document.getElementById('modal');
+function openModal() {
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden','false');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => document.getElementById('mn').focus(), 100);
+}
+function closeModal() {
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden','true');
+  document.body.style.overflow = '';
+}
+document.querySelectorAll('.open-modal').forEach(b => b.addEventListener('click', openModal));
+document.getElementById('modal-x').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { closeModal(); toggleMenu(false); }
+});
+
+// FADE-UP
+const fadeObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); fadeObs.unobserve(e.target); }});
+}, {threshold:0.08, rootMargin:'0px 0px -32px 0px'});
+document.querySelectorAll('.fade-up').forEach(el => fadeObs.observe(el));
+
+// COUNTERS
+function easeOut(t) { return 1 - Math.pow(1-t, 3); }
+const ctrObs = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    const target = +el.dataset.target;
+    const dur = 1500;
+    const start = performance.now();
+    if (window.matchMedia('(prefers-reduced-motion:reduce)').matches) { el.textContent = target; return; }
+    function step(now) {
+      const p = Math.min((now - start) / dur, 1);
+      el.textContent = Math.round(easeOut(p) * target);
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+    ctrObs.unobserve(el);
+  });
+}, {threshold:0.5});
+document.querySelectorAll('.ctr').forEach(c => ctrObs.observe(c));
+
+// FAQ
+document.querySelectorAll('.faq-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('.faq-btn').forEach(b => {
+      b.setAttribute('aria-expanded','false');
+      b.nextElementSibling.style.maxHeight = null;
+    });
+    if (!open) {
+      btn.setAttribute('aria-expanded','true');
+      btn.nextElementSibling.style.maxHeight = btn.nextElementSibling.scrollHeight + 'px';
+    }
+  });
+});
+
+// GALLERY 3D HOVER (desktop only)
+if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+  document.querySelectorAll('.gi').forEach(item => {
+    item.style.transition = 'transform .15s ease';
+    item.addEventListener('mousemove', e => {
+      const r = item.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5;
+      const y = (e.clientY - r.top) / r.height - .5;
+      item.style.transform = `perspective(800px) rotateY(${x*8}deg) rotateX(${-y*8}deg) scale(1.03)`;
+    });
+    item.addEventListener('mouseleave', () => item.style.transform = '');
+  });
+}
+
+// FORM VALIDATION
+['modal-form','footer-form'].forEach(id => {
+  const f = document.getElementById(id);
+  if (!f) return;
+  f.addEventListener('submit', e => {
+    let ok = true;
+    f.querySelectorAll('[required]').forEach(field => {
+      if (!field.value.trim()) { field.style.borderColor='var(--red)'; ok=false; }
+      else field.style.borderColor='';
+    });
+    if (!ok) e.preventDefault();
+  });
+});
+
+// LIGHTBOX
+(function(){
+  const imgs = Array.from(document.querySelectorAll('.gi img'));
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbCounter = document.getElementById('lightbox-counter');
+  let cur = 0;
+
+  function open(i){
+    cur = i;
+    lbImg.src = imgs[cur].src;
+    lbImg.alt = imgs[cur].alt;
+    lbCounter.textContent = (cur+1) + ' / ' + imgs.length;
+    lb.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function close(){
+    lb.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  function prev(){ open((cur - 1 + imgs.length) % imgs.length); }
+  function next(){ open((cur + 1) % imgs.length); }
+
+  imgs.forEach((img, i) => img.closest('.gi').addEventListener('click', () => open(i)));
+  document.getElementById('lightbox-close').addEventListener('click', close);
+  document.getElementById('lightbox-prev').addEventListener('click', e => { e.stopPropagation(); prev(); });
+  document.getElementById('lightbox-next').addEventListener('click', e => { e.stopPropagation(); next(); });
+  lb.addEventListener('click', e => { if(e.target === lb) close(); });
+
+  document.addEventListener('keydown', e => {
+    if(!lb.classList.contains('active')) return;
+    if(e.key === 'Escape') close();
+    if(e.key === 'ArrowLeft') prev();
+    if(e.key === 'ArrowRight') next();
+  });
+
+  // Touch swipe
+  let tx = 0;
+  lb.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - tx;
+    if(Math.abs(dx) > 40){ dx < 0 ? next() : prev(); }
+  });
+})();
+
+// GEOLOCATION
+const cities = ['Temperance','Monroe','Lambertville','Erie','Bedford','Ida','Luna Pier','Dundee','Milan','Carleton','Toledo','Sylvania','Maumee','Holland','Oregon','Perrysburg','Fremont'];
+if (navigator.geolocation) {
+  navigator.geolocation.getCurrentPosition(async pos => {
+    try {
+      const r = await fetch(`https://nominatim.openstreetmap.org/reverse?lat=${pos.coords.latitude}&lon=${pos.coords.longitude}&format=json`);
+      const d = await r.json();
+      const city = d.address?.city || d.address?.town || d.address?.village || '';
+      const match = cities.find(c => city.toLowerCase().includes(c.toLowerCase()));
+      if (match) document.getElementById('hero-headline').innerHTML = `Serving<br><em>${match}</em><br>Homeowners.`;
+    } catch(_) {}
+  }, ()=>{}, {timeout:5000});
+}
+</script>
+</body>
+</html>

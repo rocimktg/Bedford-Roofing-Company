@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bedford Roofing Company – Print Version</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Georgia',serif;color:#000;background:#fff;padding:40px;}
+    .header{display:flex;align-items:center;gap:24px;border-bottom:4px solid #c21d2e;padding-bottom:24px;margin-bottom:32px;}
+    .header img{height:60px;width:auto;}
+    .biz-name{font-family:Arial,sans-serif;font-weight:900;font-size:2rem;color:#000;text-transform:uppercase;letter-spacing:.02em;}
+    .biz-name em{font-style:normal;color:#c21d2e;}
+    .tagline{font-family:Arial,sans-serif;font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:#666;margin-top:4px;}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px;}
+    h2{font-family:Arial,sans-serif;font-weight:900;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #c21d2e;padding-bottom:6px;margin-bottom:12px;}
+    p,li{font-size:.9rem;line-height:1.7;color:#222;}
+    ul{padding-left:18px;}
+    ul li{margin-bottom:4px;}
+    .cta-box{background:#000;color:#fff;padding:24px 32px;text-align:center;margin-top:32px;}
+    .cta-box h3{font-family:Arial,sans-serif;font-weight:900;font-size:1.3rem;text-transform:uppercase;letter-spacing:.08em;color:#c21d2e;margin-bottom:8px;}
+    .cta-box p{font-family:Arial,sans-serif;font-size:1.05rem;color:#fff;}
+    .cta-box .phone{font-weight:900;font-size:1.6rem;color:#fff;letter-spacing:.04em;}
+    .footer-bar{margin-top:24px;font-family:Arial,sans-serif;font-size:.75rem;color:#666;text-align:center;border-top:1px solid #ddd;padding-top:16px;}
+    @media print{
+      body{padding:20px;}
+      .no-print{display:none;}
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="/logos/logo.png" alt="Bedford Roofing Company Logo" onerror="this.style.display='none'">
+    <div>
+      <div class="biz-name">BEDFORD <em>ROOFING</em> COMPANY</div>
+      <div class="tagline">Your Roof. Our Reputation.</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <h2>Contact Information</h2>
+      <p><strong>Angelo Peake, Owner</strong><br>
+      6681 Nanafield Street<br>
+      Temperance, MI 48182<br><br>
+      Phone: (734) 352-9553<br>
+      Email: angelo.peake@outlook.com<br>
+      Website: bedfordroofingcompany.com</p>
+    </div>
+    <div>
+      <h2>Credentials</h2>
+      <ul>
+        <li>Fully Licensed &amp; Insured</li>
+        <li>BBB Accredited Business</li>
+        <li>Owens Corning Preferred Contractor</li>
+        <li>Free Estimates — Always</li>
+        <li>Most Roofs Completed in 1 Day</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Services Offered</h2>
+      <ul>
+        <li>Full Roof Replacement</li>
+        <li>Asphalt Shingle Installation</li>
+        <li>Roof Repair</li>
+        <li>Roof Inspections</li>
+        <li>Decking &amp; Underlayment</li>
+        <li>Holiday Light Installation</li>
+        <li>Storm Damage Assessment</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Service Area</h2>
+      <p><strong>Southeast Michigan:</strong><br>
+      Temperance · Monroe · Lambertville · Erie · Bedford Township · Ida · Luna Pier · Dundee · Milan · Carleton</p>
+      <p style="margin-top:10px;"><strong>Northwest Ohio:</strong><br>
+      Toledo · Sylvania · Maumee · Holland · Oregon · Perrysburg · Fremont</p>
+    </div>
+  </div>
+
+  <div class="cta-box">
+    <h3>Get a Free Estimate Today</h3>
+    <p class="phone">(734) 352-9553</p>
+    <p style="margin-top:6px;">angelo.peake@outlook.com &nbsp;|&nbsp; bedfordroofingcompany.com</p>
+  </div>
+
+  <div class="footer-bar">
+    Bedford Roofing Company &nbsp;|&nbsp; 6681 Nanafield Street, Temperance, MI 48182 &nbsp;|&nbsp; Licensed &amp; Insured
+  </div>
+
+  <script>window.addEventListener('load', () => window.print());</script>
+</body>
+</html>
